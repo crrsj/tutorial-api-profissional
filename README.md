@@ -45,3 +45,5 @@ src/main/java/com/seuusuario/seuprojeto
 ├── mapper           # Configuração do ModelMapper
 ├── repository       # Interfaces de acesso a dados (Spring Data JPA)
 └── service          # Regras de negócio e orquestração das operações
+
+📖 Documentação interativa (Swagger UI): http://localhost:8080/swagger-ui/index.html#/
